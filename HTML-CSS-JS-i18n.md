@@ -69,7 +69,7 @@ $lang["此处用户名不能为空"]
      ...
      |---- /images/zh-TW/sprite.png          繁体中文图片
 
-#### 主`syyle.css` 中 `background-image` 写法：（使用优先级覆盖的逻辑）
+#### 主`style.css` 中 `background-image` 写法：（使用优先级覆盖的逻辑）
 
 ```css
 body .icon{ background-img:url("images/sprite.png"); }
